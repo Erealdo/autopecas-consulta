@@ -1,0 +1,50 @@
+[
+  {
+    "numero_os": "OS-2026-0141",
+    "placa": "RTA4B21",
+    "veiculo": "Volvo FH 540",
+    "servico": "Troca do kit de embreagem",
+    "status": "Em manutenção",
+    "data_entrada": "03/12/2026",
+    "previsao_entrega": "08/12/2026",
+    "cliente_nome": "Transportadora Exemplo Ltda",
+    "cliente_telefone": "(62) 99999-0001",
+    "valor_total": 7350.00
+  },
+  {
+    "numero_os": "OS-2026-0142",
+    "placa": "QWE7C45",
+    "veiculo": "Scania R440",
+    "servico": "Revisão de freios traseiros",
+    "status": "Aguardando peça",
+    "data_entrada": "04/12/2026",
+    "previsao_entrega": "10/12/2026",
+    "cliente_nome": "João da Silva (autônomo)",
+    "cliente_telefone": "(62) 99999-0002",
+    "valor_total": 2480.00
+  },
+  {
+    "numero_os": "OS-2026-0139",
+    "placa": "GHI2D88",
+    "veiculo": "Mercedes-Benz Actros 2651",
+    "servico": "Troca de filtros e óleo do motor",
+    "status": "Pronto para retirada",
+    "data_entrada": "01/12/2026",
+    "previsao_entrega": "05/12/2026",
+    "cliente_nome": "Logística Modelo S.A.",
+    "cliente_telefone": "(62) 99999-0003",
+    "valor_total": 1260.00
+  },
+  {
+    "numero_os": "OS-2026-0143",
+    "placa": "BRA3E19",
+    "veiculo": "DAF XF 530",
+    "servico": "Substituição da bomba d'água",
+    "status": "Aguardando aprovação do orçamento",
+    "data_entrada": "05/12/2026",
+    "previsao_entrega": "A definir",
+    "cliente_nome": "Carlos Pereira (autônomo)",
+    "cliente_telefone": "(62) 99999-0004",
+    "valor_total": 1980.00
+  }
+]

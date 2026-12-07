@@ -1,0 +1,174 @@
+[
+  {
+    "codigo": "PC-1001",
+    "nome": "Filtro de óleo do motor",
+    "categoria": "Filtros",
+    "marca": "Mann Filter",
+    "preco_venda": 200.0,
+    "preco_custo": 112.0,
+    "estoque": 23,
+    "localizacao": "Corredor A - Prateleira 2",
+    "modelos": [
+      "Scania R440",
+      "Scania G420",
+      "Volvo FH 540"
+    ]
+  },
+  {
+    "codigo": "PC-1002",
+    "nome": "Filtro de combustível separador de água",
+    "categoria": "Filtros",
+    "marca": "Fleetguard",
+    "preco_venda": 245.0,
+    "preco_custo": 150.0,
+    "estoque": 12,
+    "localizacao": "Corredor A - Prateleira 3",
+    "modelos": [
+      "Mercedes-Benz Actros 2651",
+      "Volkswagen Constellation 24.280"
+    ]
+  },
+  {
+    "codigo": "PC-2001",
+    "nome": "Kit de embreagem completo",
+    "categoria": "Transmissão",
+    "marca": "Sachs",
+    "preco_venda": 4890.0,
+    "preco_custo": 3400.0,
+    "estoque": 3,
+    "localizacao": "Depósito - Box 7",
+    "modelos": [
+      "Volvo FH 540",
+      "Volvo FM 460"
+    ]
+  },
+  {
+    "codigo": "PC-2002",
+    "nome": "Atuador de embreagem pneumático",
+    "categoria": "Transmissão",
+    "marca": "Wabco",
+    "preco_venda": 1650.0,
+    "preco_custo": 1120.0,
+    "estoque": 0,
+    "localizacao": "Depósito - Box 8",
+    "modelos": [
+      "Scania R440",
+      "Scania G420"
+    ]
+  },
+  {
+    "codigo": "PC-3001",
+    "nome": "Lona de freio traseira (jogo)",
+    "categoria": "Freios",
+    "marca": "Fras-le",
+    "preco_venda": 520.0,
+    "preco_custo": 330.0,
+    "estoque": 18,
+    "localizacao": "Corredor B - Prateleira 1",
+    "modelos": [
+      "Mercedes-Benz Actros 2651",
+      "Mercedes-Benz Atego 2430",
+      "Volkswagen Constellation 24.280"
+    ]
+  },
+  {
+    "codigo": "PC-3002",
+    "nome": "Tambor de freio",
+    "categoria": "Freios",
+    "marca": "Hipper Freios",
+    "preco_venda": 980.0,
+    "preco_custo": 640.0,
+    "estoque": 6,
+    "localizacao": "Corredor B - Prateleira 4",
+    "modelos": [
+      "Volvo FH 540",
+      "Scania R440",
+      "DAF XF 530"
+    ]
+  },
+  {
+    "codigo": "PC-4001",
+    "nome": "Bomba d'água",
+    "categoria": "Arrefecimento",
+    "marca": "Schadek",
+    "preco_venda": 1320.0,
+    "preco_custo": 870.0,
+    "estoque": 4,
+    "localizacao": "Corredor C - Prateleira 2",
+    "modelos": [
+      "DAF XF 530",
+      "Iveco Stralis 600S44T"
+    ]
+  },
+  {
+    "codigo": "AC-5001",
+    "nome": "Farol de LED (par)",
+    "categoria": "Acessórios",
+    "marca": "Hella",
+    "preco_venda": 2150.0,
+    "preco_custo": 1400.0,
+    "estoque": 5,
+    "localizacao": "Vitrine 1",
+    "modelos": [
+      "Scania R440",
+      "Scania G420"
+    ]
+  },
+  {
+    "codigo": "AC-5002",
+    "nome": "Para-sol externo em inox",
+    "categoria": "Acessórios",
+    "marca": "Inox Truck",
+    "preco_venda": 1890.0,
+    "preco_custo": 1150.0,
+    "estoque": 2,
+    "localizacao": "Depósito - Box 2",
+    "modelos": [
+      "Volvo FH 540",
+      "Volvo FM 460"
+    ]
+  },
+  {
+    "codigo": "AC-5003",
+    "nome": "Jogo de tapetes de borracha da cabine",
+    "categoria": "Acessórios",
+    "marca": "Sports Truck",
+    "preco_venda": 390.0,
+    "preco_custo": 210.0,
+    "estoque": 15,
+    "localizacao": "Vitrine 2",
+    "modelos": [
+      "Mercedes-Benz Actros 2651",
+      "Volvo FH 540",
+      "Scania R440",
+      "DAF XF 530"
+    ]
+  },
+  {
+    "codigo": "AC-5004",
+    "nome": "Defletor de ar do teto",
+    "categoria": "Acessórios",
+    "marca": "Fibra Truck",
+    "preco_venda": 1450.0,
+    "preco_custo": 900.0,
+    "estoque": 1,
+    "localizacao": "Depósito - Box 3",
+    "modelos": [
+      "Volkswagen Constellation 24.280",
+      "Mercedes-Benz Atego 2430"
+    ]
+  },
+  {
+    "codigo": "PC0111",
+    "nome": "Teste 1",
+    "categoria": "Freios",
+    "marca": "VW",
+    "preco_venda": 1000.0,
+    "preco_custo": 800.0,
+    "estoque": 2,
+    "localizacao": "teste",
+    "modelos": [
+      "FH"
+    ]
+  }
+]

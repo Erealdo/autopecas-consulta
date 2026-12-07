@@ -1,0 +1,6 @@
+{
+  "algoritmo": "pbkdf2_sha256",
+  "iteracoes": 200000,
+  "salt": "d764a1a62a33f1af49f7e147c7def14a",
+  "hash": "f0b30087d83ceec901c892532f299f13cb6ef6bb8ab6e2bc69a48daebd450f5b"
+}

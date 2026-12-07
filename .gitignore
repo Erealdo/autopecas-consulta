@@ -1,0 +1,5 @@
+__pycache__/
+logs/
+# Chave privada e certificado: cada máquina gera os seus
+certificados/*.key
+certificados/*.crt
